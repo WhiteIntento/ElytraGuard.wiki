@@ -11,9 +11,14 @@ Features:
 
 Permissions:
 
-* removeelytra.elytrafly: Allows a player to fly with the elytra. This permission is active only if it is enabled from the configuration file.
-* removeelytra.use.elytra: Allows a player to use the elytra without being forbidden. This permission is active only if it is enabled from the configuration file.
-* removeelytra.autoremoveelytra: Allows a player to use the elytra without having it removed from their inventory. This permission is active only if it is enabled from the configuration file.
+
+    elytraguard.elytrafly: This permission allows players to fly using the elytra. This permission will only work if it has been enabled from the plugin's config file. By default, only operators have this permission.
+
+    elytraguard.use.elytra: This permission allows players to use the elytra without it being forbidden. Like the first permission, this will only work if it is enabled in the config file. The default is set to operators only.
+
+    elytraguard.autoremoveelytra: This permission allows players to use the elytra without it being automatically removed from their inventory. Again, this permission will only work if it is enabled in the config file. The default is set to operators only.
+    elytraguard.reload: This permission allow to reload plugin
+
 
 Installation:
 
